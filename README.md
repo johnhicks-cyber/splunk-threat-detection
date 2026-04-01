@@ -1,1 +1,16 @@
-# splunk-threat-detection
+# SIEM Log Analysis Project (Splunk)
+
+## Objective
+Analyze logs to detect suspicious activity.
+
+## Activities
+- Log ingestion
+- Search queries
+- Alert creation
+
+## Use Cases
+- Failed login attempts
+- Suspicious IP activity
+
+## Outcome
+Simulated incident detection and response workflow.
