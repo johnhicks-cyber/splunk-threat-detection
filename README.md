@@ -14,3 +14,9 @@ Analyze logs to detect suspicious activity.
 
 ## Outcome
 Simulated incident detection and response workflow.
+
+## Skills Demonstrated
+- Risk Assessment
+- NIST RMF
+- Vulnerability Analysis
+- Security Monitoring
